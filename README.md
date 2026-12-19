@@ -75,28 +75,16 @@ Cousera Course - Data analytics with AWS  [Cloud , Analytics] - 2022
 
  ---------------------------------------------------------------------------------
  
-3.)  https://olympus1.mygreatlearning.com/course_certificate/SVBKVGWJ 
-
-  Greatlearning : SQL With data science 
 
 ---------------------------------------------------------------------------------
-4.)    https://trailblazer.me/id?uid=tiwary&cmty=trailhead
+3.)    https://trailblazer.me/id?uid=tiwary&cmty=trailhead
 
 Salesforce Trailhead  - (Mountaineer) 18000 Points, 34+ Badges  -2023
 
 ---------------------------------------------------------------------------------
-5.)
-https://insidesherpa.s3.amazonaws.com/completion-certificates/Deloitte/FqFtWwQzNxJ8Qsh5H_Deloitte_2acbiq7YY2wCsrv9d_completion_certificate.pdf
-      
-Forage (Big 4 - Deloitte Consulting Module - 2020)
 
 ---------------------------------------------------------------------------------
-6.) https://www.udemy.com/certificate/UC-c5d9781d-242d-423a-a55b-e0613a849299/  
-
-Udemy : Tibco Spotfire 2020
-
----------------------------------------------------------------------------------
-7.) SkillUp by Simplilearn
+4.) SkillUp by Simplilearn
 
 Git training :         https://simpli.app.link/vUHCp2ezjqb   
 
@@ -105,7 +93,7 @@ Git training :         https://simpli.app.link/vUHCp2ezjqb
 Data Analytics :       https://simpli.app.link/OOHHz8mzjqb   
 
 ---------------------------------------------------------------------------------
-8.) IBM : Project Management Fundamentals (Apr 23)
+5.) IBM : Project Management Fundamentals (Apr 23)
 
 https://www.credly.com/badges/98261b4f-d2e0-4339-b65c-b3edd83a4524/public_url
 
